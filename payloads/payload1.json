@@ -1,0 +1,8 @@
+{
+  "type": "message",
+  "meta_msg_id": "msg1",
+  "wa_id": "919876543210",
+  "name": "Alice",
+  "message": "Hello from JSON!",
+  "timestamp": "2025-08-08T12:00:00Z"
+}
